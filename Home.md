@@ -13,5 +13,5 @@ To run script:
 
 `perl webtrafficdump.pl <optional_timeout_in_seconds>`
 
-
+The "Top Hosts" section will display the virtualhosts (domains) to which traffic is coming.
 ![](https://i.imgur.com/YeEHQ8J.png)
