@@ -11,7 +11,7 @@ If cpan is not installed, install it first:
 
 To run script:
 
-`perl webtrafficdump.pl`
+`perl webtrafficdump.pl <optional_timeout_in_seconds>`
 
 
 ![](https://i.imgur.com/YeEHQ8J.png)
